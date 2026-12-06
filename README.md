@@ -48,6 +48,12 @@ O projeto é feito para dispositivos com **Android TV ou Google TV**. TVs **Sams
 
 Desativar um pacote necessário pode afetar funções da TV. Leia os scripts e mantenha um caminho de restauração acessível.
 
+## Outra opção de personalização
+
+O [Matcher](https://github.com/ryslavy/matcher) é um projeto independente construído sobre o CleanYourTV. O [post da versão 1.2.2](https://www.reddit.com/r/cleanyourtv/comments/1yaiasx/matcher_v122_opensource_liquid_glass_android_tv/) destaca estilos Liquid Glass, três opções de brilho do dock, fontes configuráveis por tema e um filtro para complementos em Recentes.
+
+Esses recursos pertencem ao Matcher e não vêm instalados neste fork. Antes de experimentar, confira as instruções, a compatibilidade e a licença no repositório dele.
+
 ## Créditos e licença
 
 O código e a documentação vêm do projeto [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv), de seus autores e contribuidores. Este fork preserva os créditos e os arquivos de licença do upstream. Consulte [LICENSE](LICENSE) e as licenças específicas de componentes e recursos antes de redistribuir.
